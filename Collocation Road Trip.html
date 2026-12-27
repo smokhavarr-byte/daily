@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Collocation Road Trip</title>
+<meta name="claude:search" content="A multiple-choice English game with 200 everyday collocations for life in Canada. Pick a topic, fill the blank in ten sentences, keep score and retry mistakes.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eef4f7;--card:#fff;--ink:#14313f;--sign:#0b6b4f;--on:#fff;--ok:#cdeed6;--no:#f8d3d0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1d24;--card:#1a2e38;--ink:#e8f1f4;--sign:#2a8f6e;--ok:#1f5a37;--no:#6b2b2b}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1d24;--card:#1a2e38;--ink:#e8f1f4;--sign:#2a8f6e;--ok:#1f5a37;--no:#6b2b2b}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 system-ui,sans-serif}
+main{max-width:600px;margin:auto;padding:20px}
+header{background:var(--sign);color:var(--on);border-radius:14px;padding:14px 18px;border:4px double var(--on)}
+h1{font-size:1.5rem;margin:0}
+button{display:block;width:100%;text-align:left;margin:10px 0;padding:13px 16px;font:inherit;color:inherit;background:var(--card);border:2px solid var(--sign);border-radius:10px;cursor:pointer}
+button:disabled{cursor:default}
+.ok{background:var(--ok)}.no{background:var(--no)}
+.q{font-size:1.3rem;margin:22px 0}
+</style></head><body><main>
+<header><h1>Collocation Road Trip</h1><div id="s">200 everyday phrases for life in Canada</div></header>
+<div id="v"></div></main>
+<script>
+const D=`#Home and daily routine
+I usually [do the laundry] on Sundays.
+I spent the morning [running errands] at the bank and the post office.
+Can you [take out the garbage]? The bin is full.
+Let’s [tidy up] this messy room before the guests arrive.
+She [makes the bed] as soon as she gets up.
+I [hit the snooze button] three times before getting up.
+I love [sleeping in] on weekends instead of waking early.
+I [stayed up late] finishing a show, so I’m tired.
+It takes me an hour to [get ready for] work.
+Do you want to [grab a bite]? I’m hungry.
+He can [whip up a meal] in minutes.
+I’ll just [heat up some leftovers] from last night.
+Please [load the dishwasher] with the dirty plates.
+I [pay the bills] online: hydro, phone and internet.
+We [signed a one-year lease] for the apartment.
+You must [give notice] to the landlord before moving out.
+I had to [shovel the driveway] twice because of the snow.
+He has to [mow the lawn] because the grass is long.
+The plumber came to [fix a leak] under the sink.
+We’ve [run out of] milk, so there’s none left.
+#Shopping and money
+We [stock up on] food before a big storm.
+These boots are [on sale] at half price.
+I [got a good deal] on my laptop: it was very cheap.
+[Shop around] and compare prices before you buy insurance.
+Can I [try on] this jacket to check the size?
+I need to [return an item] that doesn’t work.
+Can I [get a refund] with this receipt? I want my money back.
+Just [tap your card] on the machine to pay.
+Shall we [split the bill] and each pay half?
+We [left a tip] of 18 percent for the server.
+It’s ten dollars [plus tax], so you’ll pay a bit more.
+Some families struggle to [make ends meet] on a low income.
+I’m trying to [stick to a budget] and not overspend.
+She’s [saving up for] a car, a little every month.
+I’d like to [open an account] at this bank.
+I need to [withdraw cash] from the ATM.
+Using a credit card wisely helps you [build credit].
+He finally [paid off his debt] and owes nothing now.
+Most people [file taxes] by April 30.
+Rent downtown [costs a fortune].
+#Work and career
+I [applied for a job] by sending my résumé.
+She [landed a job] in Toronto after many interviews.
+Are there any [job openings] at your company?
+Nurses often [work shifts], including nights.
+I [worked overtime] and stayed until 9 p.m.
+I’m [taking a day off] on Friday to relax.
+He [called in sick] this morning because of a fever.
+We worked hard to [meet the deadline].
+I have to [attend a meeting] with my team at two.
+She asked her boss to [get a raise] in salary.
+He [got promoted] to manager after a year.
+Volunteering helps you [gain experience].
+I’m [giving a presentation] with slides tomorrow.
+I’ll [follow up on] that email if they don’t reply.
+Let’s [touch base] next week to see how things are going.
+I have a [heavy workload] this month, with too many tasks.
+He [makes a living] as a designer.
+She [quit her job] to go back to school.
+Many workers were [laid off] when the factory closed.
+This company values [work-life balance].
+#Health and fitness
+I need to [book an appointment] with the dentist.
+I had no appointment, so I went to a [walk-in clinic].
+It can be hard to find a [family doctor] who takes new patients.
+Where can I [fill this prescription]? Is there a pharmacy?
+I think I’m [coming down with] a cold.
+The kids keep sniffing: they have a [runny nose].
+It hurts to swallow because I have a [sore throat].
+I have a [splitting headache] and need a quiet room.
+Are you [taking any medication] at the moment?
+It took me a week to [get over] the flu.
+I’m feeling a bit [under the weather], not quite well.
+I swim three times a week to [stay in shape].
+He [works out] at the gym every morning.
+I [pulled a muscle] lifting weights.
+You should [get a checkup] once a year.
+Does this pill have any [side effects]?
+You look exhausted. Go home and [get some rest].
+Drink water to [stay hydrated] in hot weather.
+I’m [cutting down on] coffee: one cup instead of four.
+Please show your [health card] at the hospital desk.
+#Getting around
+I [take transit] to work: the bus and the subway.
+I ran down the street to [catch the bus].
+I was reading and [missed my stop].
+[Transfer to] Line 2 at the next station.
+Avoid the highway at [rush hour].
+Sorry, I’m [stuck in traffic] and the cars aren’t moving.
+My car broke down. Can you [give me a ride]?
+I’ll [pick you up] from your house at six.
+[Drop me off] at the corner, and I’ll walk from there.
+The gas light is on, so let’s [fill up the tank].
+I left my car too long and got a [parking ticket].
+Check the [road conditions] before driving in a storm.
+Watch out for [black ice] on the road: it’s hard to see.
+It’s November, time to put on [winter tires].
+The road was closed, so we had to [take a detour].
+I’m [running late] by a few minutes.
+I [booked a flight] to Vancouver online.
+We [checked in] online and got our boarding passes.
+It’s getting dark, so we should [head out] soon.
+She [commutes to work] by train from the suburbs.
+#Social life and small talk
+Canadians often [make small talk] about the weather.
+It was great to [catch up with] you and hear your news.
+We [hung out] at the park all afternoon.
+Don’t disappear after you move. Let’s [keep in touch].
+We [lost touch] after school and haven’t spoken since.
+Have you [made plans] for the weekend?
+I’m busy tonight. Can I [take a rain check]?
+I [get along with] my neighbours very well.
+Could you [do me a favour] and water my plants?
+He [paid me a compliment] about my cooking.
+They’re [throwing a party] on Saturday.
+Please [bring a dish] to the potluck.
+We invited twenty people, but only five [showed up].
+A joke can help [break the ice] with strangers.
+We both love hiking, so we [have a lot in common].
+I [ran into] Mark by chance at the mall.
+I [look forward to] seeing you next month.
+Thanks for coming, and [have a good one]!
+“Sorry I’m late.” “[No worries], it happens.”
+“Seven o’clock?” “[Sounds good]. See you then.”
+#Weather and seasons
+It’s minus 25 and [freezing cold] outside.
+[Bundle up] in a warm coat and scarf.
+With the [wind chill], minus 20 feels like minus 30.
+[Heavy snowfall] is expected, maybe 40 centimetres.
+Schools are closed, so the kids have a [snow day].
+We walked home in the [pouring rain].
+The clouds should [clear up] this afternoon.
+It’s chilly now, but it will [warm up] by Friday.
+It was so hot that we went swimming to [cool off].
+A [heat wave] pushed temperatures to 38 degrees.
+We had a [mild winter] with very little snow.
+The storm caused a [power outage], so we lit candles.
+[Check the forecast] before you go camping.
+It’s best to [dress in layers] so you can take one off.
+Be careful on the icy, [slippery sidewalk].
+It was [bright and sunny] all day.
+I forgot my umbrella and [got soaked].
+We drove north to see the red and orange [fall colours].
+Monday is a holiday. Any plans for the [long weekend]?
+They have a cabin by a lake in [cottage country].
+#Services and phone calls
+I’d like to [make a reservation] for two at seven.
+Are you ready to [place your order]?
+Is that [for here or to go]?
+People [lined up] outside the store before it opened.
+Please [fill out this form] with your name and address.
+I need to [renew my driver’s licence] before it expires.
+A utility bill can be used as [proof of address].
+Bring [photo ID], such as a passport.
+I called [customer service] about my broken phone.
+I was [on hold] for an hour, listening to music.
+Please don’t [hang up]; stay on the line.
+I’m busy now. Can I [call you back] later?
+She’s not here. Would you like to [leave a message]?
+The service was terrible, so she [filed a complaint].
+A technician will [set up the internet] on Monday.
+I want to [cancel my subscription] so they stop charging me.
+You can [track your package] online to see where it is.
+Sorry, that size is [out of stock].
+What are your [store hours]? When do you close?
+Delivery is free: there’s [no charge].
+#Study and technology
+I’m [taking a course] in the evenings.
+I [signed up for] yoga and paid the fee.
+[Hand in] your assignment to the teacher by Monday.
+I want to [brush up on] my rusty French.
+Children [pick up a language] quickly just by hearing it.
+You’re [making great progress]; your English is much better.
+[Pay attention] to the road signs.
+I always [take notes] in class.
+[Look up] the word in an online dictionary.
+I can’t [figure out] how this app works.
+Don’t forget to [charge your phone] tonight.
+My [battery is dying]; it’s at 2 percent.
+Your voice is breaking up. I have a [poor connection].
+I can’t [log in] to my account.
+I forgot it, so I had to [reset my password].
+[Back up your files] in case your laptop breaks.
+[Install the latest update] to fix the bug.
+I was [scrolling through] photos on my phone.
+Can you [send me the link] to that website?
+We can’t hear you. [You’re on mute].
+#Feelings, opinions and decisions
+I need to [make a decision] soon: yes or no.
+She said yes, then [changed her mind].
+[Keep in mind] that stores close early on holidays.
+Now that you’ve explained it, that [makes sense].
+I’m [having second thoughts] about buying that house.
+Let’s make sure we’re [on the same page] before we start.
+It’s hard at first, but you’ll [get the hang of it].
+I [feel homesick] and miss my family back home.
+Are you [settling in] well in your new city?
+I’m [fed up with] the noise. I can’t take it anymore.
+He’s [stressed out] about his exams.
+Take a deep breath and [calm down].
+You look sad. This video will [cheer you up].
+I [highly recommend] that café; you’ll love it.
+I [strongly disagree] with that; it’s completely wrong.
+[Take it easy] this weekend and relax.
+[Look on the bright side]: at least nobody was hurt.
+I [can’t be bothered] to cook tonight.
+“Pizza or sushi?” “It’s [up to you].”
+You’ve never tried skating? [Give it a shot]!`;
+const T=D.split('#').slice(1).map(b=>{const [n,...l]=b.trim().split('\n');return{n,q:l.map(s=>({s,a:s.match(/\[(.+?)\]/)[1],t:n}))}}),all=T.flatMap(t=>t.q);
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let Q,i,score,miss;
+const v=document.getElementById('v'),sub=document.getElementById('s');
+const el=(tag,text,fn,c)=>{const e=document.createElement(tag);e.textContent=text;if(fn)e.onclick=fn;if(c)e.className=c;v.append(e);return e};
+function home(){v.textContent='';sub.textContent='200 everyday phrases for life in Canada';el('p','Choose a road. Each trip has 10 questions.');el('button','Surprise me: all topics',()=>start(all));T.forEach(t=>el('button',t.n,()=>start(t.q)))}
+function start(pool){Q=mix(pool).slice(0,10);i=score=0;miss=[];show()}
+function show(){v.textContent='';const q=Q[i];sub.textContent=`Question ${i+1} of ${Q.length}. Score: ${score}`;
+const cap=x=>/^[“"]?\[/.test(q.s)?x[0].toUpperCase()+x.slice(1):/^(I|You’re)\b/.test(x)?x:x[0].toLowerCase()+x.slice(1);
+el('p',q.s.replace(/\[.+?\]/,'______'),0,'q');
+const opts=mix([q,...mix(all.filter(o=>o.t!==q.t&&o.a.toLowerCase()!==q.a.toLowerCase())).slice(0,3)]);
+const bs=opts.map(o=>el('button',cap(o.a),function(){bs.forEach(b=>b.disabled=true);bs[opts.indexOf(q)].className='ok';
+if(o===q)score++;else{this.className='no';miss.push(q)}
+el('p',(o===q?'Great job! ':'Not quite. ')+q.s.replace(/[\[\]]/g,''));
+el('button',i+1<Q.length?'Next question':'See my score',()=>{++i<Q.length?show():end()}).focus()}))}
+function end(){v.textContent='';sub.textContent='Trip finished';el('p',`You scored ${score} out of ${Q.length}.`,0,'q');
+if(miss.length){miss.forEach(m=>el('p',m.s.replace(/[\[\]]/g,'')));const r=miss;el('button','Practise my mistakes',()=>start(r))}
+el('button','Choose another road',home)}
+home();
+</script></body></html>
